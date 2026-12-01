@@ -67,5 +67,215 @@
     ],
     "deskripsi": "Kamar premium dengan AC dan kamar mandi dalam.",
     "foto_url": "https://placehold.co/800x500/FDF2F8/9D174D.png?text=Kamar+05"
+  },
+  {
+    "id": "K06",
+    "nomor": "06",
+    "tipe": "Standar",
+    "harga_bulanan": 650000,
+    "fasilitas": [
+      "Kasur",
+      "Lemari",
+      "Meja Belajar"
+    ],
+    "deskripsi": "Kamar standar untuk satu penghuni dengan fasilitas dasar.",
+    "foto_url": "https://placehold.co/800x500/E8F0FE/1E3A8A.png?text=Kamar+06"
+  },
+  {
+    "id": "K07",
+    "nomor": "07",
+    "tipe": "Standar Plus",
+    "harga_bulanan": 750000,
+    "fasilitas": [
+      "Kasur",
+      "Lemari",
+      "Meja Belajar",
+      "Kipas Angin"
+    ],
+    "deskripsi": "Kamar dengan fasilitas dasar dan kipas angin.",
+    "foto_url": "https://placehold.co/800x500/EEF2FF/3730A3.png?text=Kamar+07"
+  },
+  {
+    "id": "K08",
+    "nomor": "08",
+    "tipe": "Premium",
+    "harga_bulanan": 900000,
+    "fasilitas": [
+      "Kasur",
+      "Lemari",
+      "Meja Belajar",
+      "AC",
+      "Kamar Mandi Dalam"
+    ],
+    "deskripsi": "Kamar premium dengan AC dan kamar mandi dalam.",
+    "foto_url": "https://placehold.co/800x500/ECFDF5/065F46.png?text=Kamar+08"
+  },
+  {
+    "id": "K09",
+    "nomor": "09",
+    "tipe": "Standar",
+    "harga_bulanan": 650000,
+    "fasilitas": [
+      "Kasur",
+      "Lemari",
+      "Meja Belajar"
+    ],
+    "deskripsi": "Kamar standar untuk satu penghuni dengan fasilitas dasar.",
+    "foto_url": "https://placehold.co/800x500/FFF7ED/9A3412.png?text=Kamar+09"
+  },
+  {
+    "id": "K10",
+    "nomor": "10",
+    "tipe": "Standar Plus",
+    "harga_bulanan": 750000,
+    "fasilitas": [
+      "Kasur",
+      "Lemari",
+      "Meja Belajar",
+      "Kipas Angin"
+    ],
+    "deskripsi": "Kamar dengan fasilitas dasar dan kipas angin.",
+    "foto_url": "https://placehold.co/800x500/FDF2F8/9D174D.png?text=Kamar+10"
+  },
+  {
+    "id": "K11",
+    "nomor": "11",
+    "tipe": "Premium",
+    "harga_bulanan": 900000,
+    "fasilitas": [
+      "Kasur",
+      "Lemari",
+      "Meja Belajar",
+      "AC",
+      "Kamar Mandi Dalam"
+    ],
+    "deskripsi": "Kamar premium dengan AC dan kamar mandi dalam.",
+    "foto_url": "https://placehold.co/800x500/E8F0FE/1E3A8A.png?text=Kamar+11"
+  },
+  {
+    "id": "K12",
+    "nomor": "12",
+    "tipe": "Standar",
+    "harga_bulanan": 650000,
+    "fasilitas": [
+      "Kasur",
+      "Lemari",
+      "Meja Belajar"
+    ],
+    "deskripsi": "Kamar standar untuk satu penghuni dengan fasilitas dasar.",
+    "foto_url": "https://placehold.co/800x500/EEF2FF/3730A3.png?text=Kamar+12"
+  },
+  {
+    "id": "K13",
+    "nomor": "13",
+    "tipe": "Standar Plus",
+    "harga_bulanan": 750000,
+    "fasilitas": [
+      "Kasur",
+      "Lemari",
+      "Meja Belajar",
+      "Kipas Angin"
+    ],
+    "deskripsi": "Kamar dengan fasilitas dasar dan kipas angin.",
+    "foto_url": "https://placehold.co/800x500/ECFDF5/065F46.png?text=Kamar+13"
+  },
+  {
+    "id": "K14",
+    "nomor": "14",
+    "tipe": "Premium",
+    "harga_bulanan": 900000,
+    "fasilitas": [
+      "Kasur",
+      "Lemari",
+      "Meja Belajar",
+      "AC",
+      "Kamar Mandi Dalam"
+    ],
+    "deskripsi": "Kamar premium dengan AC dan kamar mandi dalam.",
+    "foto_url": "https://placehold.co/800x500/FFF7ED/9A3412.png?text=Kamar+14"
+  },
+  {
+    "id": "K15",
+    "nomor": "15",
+    "tipe": "Standar",
+    "harga_bulanan": 650000,
+    "fasilitas": [
+      "Kasur",
+      "Lemari",
+      "Meja Belajar"
+    ],
+    "deskripsi": "Kamar standar untuk satu penghuni dengan fasilitas dasar.",
+    "foto_url": "https://placehold.co/800x500/FDF2F8/9D174D.png?text=Kamar+15"
+  },
+  {
+    "id": "K16",
+    "nomor": "16",
+    "tipe": "Standar Plus",
+    "harga_bulanan": 750000,
+    "fasilitas": [
+      "Kasur",
+      "Lemari",
+      "Meja Belajar",
+      "Kipas Angin"
+    ],
+    "deskripsi": "Kamar dengan fasilitas dasar dan kipas angin.",
+    "foto_url": "https://placehold.co/800x500/E8F0FE/1E3A8A.png?text=Kamar+16"
+  },
+  {
+    "id": "K17",
+    "nomor": "17",
+    "tipe": "Premium",
+    "harga_bulanan": 900000,
+    "fasilitas": [
+      "Kasur",
+      "Lemari",
+      "Meja Belajar",
+      "AC",
+      "Kamar Mandi Dalam"
+    ],
+    "deskripsi": "Kamar premium dengan AC dan kamar mandi dalam.",
+    "foto_url": "https://placehold.co/800x500/EEF2FF/3730A3.png?text=Kamar+17"
+  },
+  {
+    "id": "K18",
+    "nomor": "18",
+    "tipe": "Standar",
+    "harga_bulanan": 650000,
+    "fasilitas": [
+      "Kasur",
+      "Lemari",
+      "Meja Belajar"
+    ],
+    "deskripsi": "Kamar standar untuk satu penghuni dengan fasilitas dasar.",
+    "foto_url": "https://placehold.co/800x500/ECFDF5/065F46.png?text=Kamar+18"
+  },
+  {
+    "id": "K19",
+    "nomor": "19",
+    "tipe": "Standar Plus",
+    "harga_bulanan": 750000,
+    "fasilitas": [
+      "Kasur",
+      "Lemari",
+      "Meja Belajar",
+      "Kipas Angin"
+    ],
+    "deskripsi": "Kamar dengan fasilitas dasar dan kipas angin.",
+    "foto_url": "https://placehold.co/800x500/FFF7ED/9A3412.png?text=Kamar+19"
+  },
+  {
+    "id": "K20",
+    "nomor": "20",
+    "tipe": "Premium",
+    "harga_bulanan": 900000,
+    "fasilitas": [
+      "Kasur",
+      "Lemari",
+      "Meja Belajar",
+      "AC",
+      "Kamar Mandi Dalam"
+    ],
+    "deskripsi": "Kamar premium dengan AC dan kamar mandi dalam.",
+    "foto_url": "https://placehold.co/800x500/FDF2F8/9D174D.png?text=Kamar+20"
   }
 ]
