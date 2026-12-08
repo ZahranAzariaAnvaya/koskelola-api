@@ -10,7 +10,7 @@
       "Meja Belajar"
     ],
     "deskripsi": "Kamar standar untuk satu penghuni dengan fasilitas dasar.",
-    "foto_url": "https://placehold.co/800x500/E8F0FE/1E3A8A.png?text=Kamar+01"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-01.jpg"
   },
   {
     "id": "K02",
@@ -23,7 +23,7 @@
       "Meja Belajar"
     ],
     "deskripsi": "Kamar standar untuk satu penghuni dengan fasilitas dasar.",
-    "foto_url": "https://placehold.co/800x500/EEF2FF/3730A3.png?text=Kamar+02"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-02.jpg"
   },
   {
     "id": "K03",
@@ -37,7 +37,7 @@
       "Kipas Angin"
     ],
     "deskripsi": "Kamar dengan fasilitas dasar dan kipas angin.",
-    "foto_url": "https://placehold.co/800x500/ECFDF5/065F46.png?text=Kamar+03"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-03.jpg"
   },
   {
     "id": "K04",
@@ -51,7 +51,7 @@
       "Kipas Angin"
     ],
     "deskripsi": "Kamar dengan fasilitas dasar dan kipas angin.",
-    "foto_url": "https://placehold.co/800x500/FFF7ED/9A3412.png?text=Kamar+04"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-04.jpg"
   },
   {
     "id": "K05",
@@ -66,7 +66,7 @@
       "Kamar Mandi Dalam"
     ],
     "deskripsi": "Kamar premium dengan AC dan kamar mandi dalam.",
-    "foto_url": "https://placehold.co/800x500/FDF2F8/9D174D.png?text=Kamar+05"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-05.jpg"
   },
   {
     "id": "K06",
@@ -79,7 +79,7 @@
       "Meja Belajar"
     ],
     "deskripsi": "Kamar standar untuk satu penghuni dengan fasilitas dasar.",
-    "foto_url": "https://placehold.co/800x500/E8F0FE/1E3A8A.png?text=Kamar+06"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-06.jpg"
   },
   {
     "id": "K07",
@@ -93,7 +93,7 @@
       "Kipas Angin"
     ],
     "deskripsi": "Kamar dengan fasilitas dasar dan kipas angin.",
-    "foto_url": "https://placehold.co/800x500/EEF2FF/3730A3.png?text=Kamar+07"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-07.jpg"
   },
   {
     "id": "K08",
@@ -108,7 +108,7 @@
       "Kamar Mandi Dalam"
     ],
     "deskripsi": "Kamar premium dengan AC dan kamar mandi dalam.",
-    "foto_url": "https://placehold.co/800x500/ECFDF5/065F46.png?text=Kamar+08"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-08.jpg"
   },
   {
     "id": "K09",
@@ -121,7 +121,7 @@
       "Meja Belajar"
     ],
     "deskripsi": "Kamar standar untuk satu penghuni dengan fasilitas dasar.",
-    "foto_url": "https://placehold.co/800x500/FFF7ED/9A3412.png?text=Kamar+09"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-09.jpg"
   },
   {
     "id": "K10",
@@ -135,7 +135,7 @@
       "Kipas Angin"
     ],
     "deskripsi": "Kamar dengan fasilitas dasar dan kipas angin.",
-    "foto_url": "https://placehold.co/800x500/FDF2F8/9D174D.png?text=Kamar+10"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-10.jpg"
   },
   {
     "id": "K11",
@@ -150,7 +150,7 @@
       "Kamar Mandi Dalam"
     ],
     "deskripsi": "Kamar premium dengan AC dan kamar mandi dalam.",
-    "foto_url": "https://placehold.co/800x500/E8F0FE/1E3A8A.png?text=Kamar+11"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-11.jpg"
   },
   {
     "id": "K12",
@@ -163,7 +163,7 @@
       "Meja Belajar"
     ],
     "deskripsi": "Kamar standar untuk satu penghuni dengan fasilitas dasar.",
-    "foto_url": "https://placehold.co/800x500/EEF2FF/3730A3.png?text=Kamar+12"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-12.jpg"
   },
   {
     "id": "K13",
@@ -177,7 +177,7 @@
       "Kipas Angin"
     ],
     "deskripsi": "Kamar dengan fasilitas dasar dan kipas angin.",
-    "foto_url": "https://placehold.co/800x500/ECFDF5/065F46.png?text=Kamar+13"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-13.jpg"
   },
   {
     "id": "K14",
@@ -192,7 +192,7 @@
       "Kamar Mandi Dalam"
     ],
     "deskripsi": "Kamar premium dengan AC dan kamar mandi dalam.",
-    "foto_url": "https://placehold.co/800x500/FFF7ED/9A3412.png?text=Kamar+14"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-14.jpg"
   },
   {
     "id": "K15",
@@ -205,7 +205,7 @@
       "Meja Belajar"
     ],
     "deskripsi": "Kamar standar untuk satu penghuni dengan fasilitas dasar.",
-    "foto_url": "https://placehold.co/800x500/FDF2F8/9D174D.png?text=Kamar+15"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-15.jpg"
   },
   {
     "id": "K16",
@@ -219,7 +219,7 @@
       "Kipas Angin"
     ],
     "deskripsi": "Kamar dengan fasilitas dasar dan kipas angin.",
-    "foto_url": "https://placehold.co/800x500/E8F0FE/1E3A8A.png?text=Kamar+16"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-16.jpg"
   },
   {
     "id": "K17",
@@ -234,7 +234,7 @@
       "Kamar Mandi Dalam"
     ],
     "deskripsi": "Kamar premium dengan AC dan kamar mandi dalam.",
-    "foto_url": "https://placehold.co/800x500/EEF2FF/3730A3.png?text=Kamar+17"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-17.jpg"
   },
   {
     "id": "K18",
@@ -247,7 +247,7 @@
       "Meja Belajar"
     ],
     "deskripsi": "Kamar standar untuk satu penghuni dengan fasilitas dasar.",
-    "foto_url": "https://placehold.co/800x500/ECFDF5/065F46.png?text=Kamar+18"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-18.jpg"
   },
   {
     "id": "K19",
@@ -261,7 +261,7 @@
       "Kipas Angin"
     ],
     "deskripsi": "Kamar dengan fasilitas dasar dan kipas angin.",
-    "foto_url": "https://placehold.co/800x500/FFF7ED/9A3412.png?text=Kamar+19"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-19.jpg"
   },
   {
     "id": "K20",
@@ -276,6 +276,6 @@
       "Kamar Mandi Dalam"
     ],
     "deskripsi": "Kamar premium dengan AC dan kamar mandi dalam.",
-    "foto_url": "https://placehold.co/800x500/FDF2F8/9D174D.png?text=Kamar+20"
+    "foto_url": "https://raw.githubusercontent.com/ZahranAzariaAnvaya/koskelola-api/main/images/kamar-20.jpg"
   }
 ]
